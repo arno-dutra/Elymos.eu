@@ -27,11 +27,11 @@ window.contenu = `{
     "espace": "gallerie",
     "left": "0px",
     "top": "0px",
-    "type": "image",
-	"src": "IMG_3385.jpg",
-    "legend": "Pamillon",
+    "type": "html",
+	"src": "car.html",
+    "legend": "Déphasés : Une expérience de vidéomusique participative",
 	"nav_type": "instant",
-	"nav_date": "31/07/2022"
+	"nav_date": "05/04/2024"
   },
   
   "gallerie-2": {
