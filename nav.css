@@ -22,6 +22,8 @@
   --musico_bdr: #0c71b9;
   --pro_inge_bg: #d5efde;
   --pro_inge_bdr: #038A36;
+  --jobs_bg: #244c5c;
+  --jobs_bdr: #b86f47;
 }
 
 #nav_container {
@@ -169,8 +171,13 @@
 }
 
 .nav_timepoint_pro_inge {
-	background-color: var(--pro_inge_bg);
-	border-color: var(--pro_inge_bdr);
+    background-color: var(--pro_inge_bg);
+    border-color: var(--pro_inge_bdr);
+}
+
+.nav_timepoint_jobs {
+    background-color: var(--jobs_bg);
+    border-color: var(--jobs_bdr);
 }
 
 

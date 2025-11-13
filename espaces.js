@@ -111,6 +111,17 @@ window.espaces = `
 		"width": 5000,
 		"type": "Carriere",
 		"name": "Ingénieur"
+	},
+
+	"jobs": {
+		"backgroundColor": "#244c5c",
+		"x": 45500,
+		"y": 500,
+		"top": 0,
+		"left": 45000,
+		"width": 5000,
+		"type": "Carriere",
+		"name": "Jobs"
 	}
 }
 
