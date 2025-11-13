@@ -79,6 +79,18 @@ window.contenu = `{
 	"nav_date": "05/07/2021"
   },
   
+  "gallerie-5": {
+    "espace": "gallerie",
+    "left": "0px",
+    "top": "0px",
+    "type": "html",
+	"src": "typo.html",
+    "legend": "Typo 1 : Décorez",
+	"link": "https://elymos.eu/html/gallerie/typo.ttf",
+	"nav_type": "instant",
+	"nav_date": "09/07/2024"
+  },
+  
   "minecraft-1": {
     "espace": "minecraft",
     "left": "0px",
@@ -385,7 +397,7 @@ window.contenu = `{
 	"nav_type": "timespan",
 	"nav_class": "-a",
 	"nav_starting_date": "06/09/2021",
-	"nav_ending_date": "30/05/2023"
+	"nav_ending_date": "30/05/2024"
   },
 
   "compos-1": {
@@ -450,5 +462,17 @@ window.contenu = `{
 	"player": "MuseScore",
 	"nav_type": "instant",
 	"nav_date": "30/04/2023"
+  },
+
+  "jobs-1": {
+    "espace": "jobs",
+    "left": "0px",
+    "top": "0px",
+    "type": "html",
+	"src": "alex_hotel.html",
+	"nav_type": "timespan",
+	"nav_class": "-a",
+	"nav_starting_date": "30/07/2024",
+	"nav_ending_date": "now"
   }
 }`;

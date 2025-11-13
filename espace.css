@@ -8,10 +8,11 @@
 .panneau {
 	width: var(--panneau-width);
 	border: 1px solid;
-	border-radius: 56px;
+	border-radius: 102px;
 	overflow: hidden;
 	display: flex;
 	flex-direction: column;
+	corner-shape: superellipse(1.5);
 }
 
 td {
