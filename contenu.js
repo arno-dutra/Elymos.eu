@@ -23,6 +23,18 @@ window.contenu = `{
 	"nav_ending_date": "now"
   },
 
+  "code-3": {
+    "espace": "code",
+    "left": "0px",
+    "top": "0px",
+    "type": "html",
+	"src": "code-3.html",
+	"nav_type": "timespan",
+	"nav_class": "-b",
+	"nav_starting_date": "02/03/2024",
+	"nav_ending_date": "now"
+  },
+
   "polypapier-1": {
     "espace": "polypapier",
     "left": "0px",

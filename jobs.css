@@ -25,6 +25,7 @@
 
 .highlight_jobs {
 	color: #b86f47;
+    font-weight: bold;
 }
 
 .link_jobs {
@@ -36,4 +37,9 @@
 .title_jobs {
 	color: #244c5c;
 	font-family: Trebuchet;
+}
+
+.subtitle_jobs {
+    color: #244c5c;
+    font-family: Trebuchet;
 }

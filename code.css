@@ -27,6 +27,12 @@
 	color: #f4ae57;
 }
 
+.code_code {
+    background-color: #46545c;
+    border-radius: 4px;
+    padding-inline: 0.33em;
+}
+
 .link_code {
 	color: #ec6066;
  	font-weight: bold;
