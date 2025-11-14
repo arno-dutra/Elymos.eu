@@ -1,0 +1,47 @@
+<!doctype html>
+<html xmlns="http://www.w3.org/1999/html">
+<head>
+<meta charset="utf-8">
+<title>Document sans nom</title>
+<link href="../../code.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+	<div style="margin: 50px">
+	<h1 class="title_code">Synchrotron</h1>
+	
+        <p class="p_code">Cette technologie se présente comme <span class="highlight_code">un serveur et un framework de programmation orienté objet en réseau</span>.
+            Contrairement au paradigme RestFull ou GraphQL, Synchrotron est conçu pour un environnement constitué d'<span class="highlight_code">un seul serveur et de plusieurs clients</span>.
+            Le serveur synchrotron agit alors comme un routeur, une memoire cache commune, un outil de gestion de permissions.
+        </p>
+        <p class="p_code">Différents clients se connectent à un serveur central et y déclarent des nœuds représentant les concepts
+        de la programmation orientée objet. Il existe 4 types de nœuds:</p>
+    <li class="p_code">
+        Les <span class="highlight_code">ObjectNode</span> représentant les objets instanciés.
+    </li>
+    <li class="p_code">
+        Les <span class="highlight_code">ValueNode</span> représentant les attributs de ces objets.
+    </li>
+    <li class="p_code">
+        Les <span class="highlight_code">MethodNode</span> représentant les méthodes associées à ces objets.
+    </li>
+    <li class="p_code">
+        Les <span class="highlight_code">TableNode</span> représentant une liste d'objet. S'ils partagent une sous
+        structure commune, il est possible de filtrer les objets selon leurs attributs communs à la manière d'un
+        <span class="code_code">SELECT ... WHERE ...</span> en SQL.
+    </li>
+    <p class="p_code">Chaque client (microservice ou utilisateur) expose ainsi ses objets et les attributs qu'il souhaite mettre en
+    commun. Selon leurs permissions, les microservice et groupes d'utilisateurs peuvent accéder,
+        modifier, supprimer, exécuter, ou écouter les modifications faites sur les nœuds.</p>
+        <p class="p_code">Cela permet à deux clients d'instancier en parallèle un
+    même objet, de synchroniser la valeur de ses attributs d'une part (ValueNode), mais aussi si l'un des attributs
+    est une liste d'objets (TableNode), de synchroniser la liste de sorte que si un objet est ajouté par l'un, l'autre
+    créer automatiquement une instance pour ce nouvel objet. Ainsi deux clients peuvent partager des objets et arborescence d'objets et se
+    focaliser chacun sur un aspect particulier de cet objet.
+    </p>
+        <p class="p_code">Développé en <span class="highlight_code">rust</span>, l'api client s'exporte en rust,
+            typescript (via <span class="highlight_code">webassembly</span>) et python (via <span class="highlight_code">PyO3</span>).</p>
+
+	</div>
+</body>
+</html>

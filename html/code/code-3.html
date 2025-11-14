@@ -1,31 +1,35 @@
 <!doctype html>
 <html>
 <head>
-<meta charset="utf-8">
-<title>Document sans nom</title>
-<link href="../../code.css" rel="stylesheet" type="text/css">
+    <meta charset="utf-8">
+    <title>Document sans nom</title>
+    <link href="../../code.css" rel="stylesheet" type="text/css">
 </head>
 
 <body>
-	<div style="margin: 50px">
-	<h1 class="title_code">Cartographe</h1>
-	
-	<p class="p_code">Pourquoi, à l'ère du cloud, on ne navigue pas dans ses fichiers locaux comme sur internet ? Pourquoi reste-il une frontière entre le local et le en ligne alors que presque toutes les applications se connectent à internet ? Pourquoi ne pas utiliser son navigateur comme exploreur de fichiers ? </p>
-	<p class="p_code">Pourquoi votre bureau est souvent mal rangé, avec des fichiers éparpillés un peu partout ? Et pourquoi est-il si difficile de le ranger ? </p>
-		
-	<p class="p_code">L'idée de ce projet est de proposer un explorateur de fichier portable sur Windows, MacOS et Linux qui s'intègre dans votre navigateur pour fluidifier les échangent entre votre machine et le web. Aussi, en plus de proposer un aperçu sous forme de liste ou de grille de vos fichiers, cette application vous propose de voir chacun de vos dossiers comme des cartes mentales. Votre ordinateur devient une <span class="highlight_code">arborescence de cartes mentales</span> où vous pouvez disposer spatialement vos fichiers et dossier dans chaque carte, faire des liens entre eux, ajouter des marques et faire des groupes. <span class="highlight_code">Vos fichiers deviennent les éléments de votre carte mentale</span>. Un fichier txt sera affiché comme une zone de texte, un fichier url comme un lien vers une page web, etc. </p>
-	
-	<p class="p_code">Cet outil permet de repenser son rapport aux fichiers en organisant ses dossiers comme on le fait dans son esprit. </p>
-		
-	<p class="p_code">Voici quelques aperçus de l'application.</p>
-		
-	<img src="code-3-image-1.png" width=100%>
-	
-	<p class="p_code"><br>L'application fonctionne comme une application web dont le serveur se trouve en local, ce qui permet d'obtenir des permissions supplémentaires. L'application exploite les frameworks <span class="highlight_code">VueJS</span> pour le front end et <span class="highlight_code">FastAPI</span> pour le back end.</p>
-		
-		
-	<span class="p_code">L’ensemble du code peut être retrouvé en OpenSource sur mon <a href="https://github.com/arno-dutra?tab=repositories" target="_blank" class="link_code">
-    <span>github</span></a>.</span>
-	</div>
+<div style="margin: 50px">
+    <h1 class="title_code">Cartographe : phase exploratoire</h1>
+
+    <p class="p_code">Dans un premier temps, j'ai cherché à identifier les difficultés liées au développement du projet. J'ai donc décidé de coder un prototype qui se focalise sur les fonctionnalités, laissant les enjeux d'UI pour une autre phase de développement. </p>
+
+    <p class="p_code">Différents points critiques ont relevé mon attention. </p>
+    <ul>
+
+        <li class="p_code">L'architecture a été pensée autour du peer to peer. En installant l'application, on fait de son ordinateur un serveur ayant accès à ses fichiers locaux, auquel on se connecte via une interface web hébergée localement. Cela permet d'inviter d'autres personnes dans ses dossiers tout en garantissant que les données soient autohébergées. </li>
+        <li class="p_code">Les raccourcis et lien symboliques (symlink) cassent la structure arborescente des répertoires. Comme je souhaite qu'ils affichent le fichier cible, cela signifie qu'il faut distinguer le fichier de son contenu dans le code.</li>
+        <li class="p_code">Les applets (micro programme permettant l'aperçu et l'édition d'un type de fichier) devant être modulaires, il faut les construire sous forme de microservices indépendants. Cela permet alors d'avoir un store d'applets.</li>
+        <li class="p_code">La synchronisation des données d'un client à l'autre nécessite l'utilisation de websocket. Toutefois, en raison du nombre potentiellement important de fichiers à synchroniser d'un client à l'autre, il a fallu penser à utiliser un websocket pour l'ensemble des fichiers plutôt qu'un websocket par fichier.</li>
+
+    </ul>
+
+    <p class="p_code">Cette première approche a aussi été l'occasion de découvrir <span class="highlight_code">Vue3</span>, <span class="highlight_code">TypeScript</span>, <span class="highlight_code">FastAPI</span> et <span class="highlight_code">Cython</span> pour accéder à l'API windows en C++ depuis python.</p>
+
+    <p class="p_code">Voici un premier aperçu de l'application cherchant à reprendre les codes à la fois des explorateurs de fichiers et des outils de boards.</p>
+
+    <img src="code-3-image-1.png" width=100%>
+
+    <p class="p_code">Pour répondre proprement à plusieurs des points sensibles de ce projet, j'ai décidé d'entreprendre de développer un framework pour gérer la synchronisation et l'orchestration des microservices : <span class="highlight_code">Synchrotron</span>.</p>
+
+</div>
 </body>
 </html>

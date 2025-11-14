@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Document sans nom</title>
+<link href="../../code.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+<div style="margin: 50px">
+    <h1 class="title_code">Cartographe : les maquettes</h1>
+
+    <p class="p_code">J'envisage le développement de l'application en plusieurs itérations. Les détails des maquettes peuvent encore maturer mais la direction générale est la suivante.</p>
+
+    <h2 class="h2_code">V1: Affiche en grille</h2>
+    <p class="p_code">Cette version est la plus simple, elle permet de visualiser les blocs de programmation en grille, mais intègre déjà le moteur graphique pour le rendu sous forme de map. J'envisage l'utilisation de <span class="highlight_code">PixiJs</span>. <span class="highlight_code">Synchrotron</span> sera utilisé pour l'architecture globale du projet et la synchronisation des données entre les clients, ce qui leur permet de commencer à collaborer. Cette version intègre l'<span class="highlight_code">ensemble des fonctions d'un explorateur de fichier</span> mais <span class="highlight_code">affiche déjà le contenu des fichiers</span> au lieu de simplement l'icône. </p>
+    <img src="code-5-image-3.png" width=100%>
+
+    <h2 class="h2_code">V2: Affiche en board</h2>
+    <p class="p_code">L'affichage en board se place dans la continuation de l'affichage en grille y compris en terme d'expérience utilisateur. Depuis l'affichage en grille, l'utilisateur peut commencer à déplacer, redimensionner et faire des liens entre les éléments pour construire petit à petit un board. Il peut bien sûr revenir à l'affichage en grille et revenir à l'affichage en board par la suite. Cette version se focalise sur la <span class="highlight_code">responsivité des applets</span> et l'aide à l'<span class="highlight_code">organisation des éléments</span> pour maintenir le board ordonné et lisible.</p>
+    <img src="code-5-image-2.png" width=100%>
+
+    <h2 class="h2_code">V3: Ajout des blocs d'exécution</h2>
+    <p class="p_code">Cette phase est la plus lointaine, mais mérite d'être pensée dès à présent. J'envisage de permettre d'utiliser les flèches entre les éléments pour intégrer de la logique et faire de la programmation nodale. Les éléments se divisent alors en 3 types :</p>
+    <ul>
+        <li class="p_code">Les <span class="highlight_code">données</span> : ce sont des fichiers, dossiers ou groupe de fichiers. Ils représentent les fichiers "classiques" et leurs différentes visualisations possibles. Ce sont les éléments en bleu foncé.</li>
+        <li class="p_code">Les <span class="highlight_code">opérateurs</span> : ce sont des fichiers ou dossiers qui représentent des fonctions d'exécution. Dans l'exemple suivant, ce sont les éléments en vert. Ils représentent des fonctions simples issues des principaux logiciels du quotidien. </li>
+        <li class="p_code">Les <span class="highlight_code">contextes</span> : ce sont des fichiers qui représentent des groupes d'éléments et les situent dans une utilisation particulière. Par exemple, des fichiers audio peuvent être placés le contexte d'une liste de lecture pour pouvoir être utilisés de la sorte. Des fichiers textes, images, audio ou vidéos placés dans un contexte fil de commentaire ou chat permettent de les utiliser de la sorte. Ce sont les cadres.</li>
+    </ul>
+    <img src="code-5-image-1.png" width=100%>
+    <img src="code-5-image-4.png" width=100%>
+
+</div>
+</body>
+</html>

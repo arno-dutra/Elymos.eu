@@ -23,6 +23,10 @@
 	font-family: Trebuchet;
 }
 
+li.p_code {
+    list-style-position: outside; /* keeps bullet outside */
+}
+
 .highlight_code {
 	color: #f4ae57;
 }
@@ -40,6 +44,11 @@
 }
 
 .title_code {
-	color: #fff;
-	font-family: Trebuchet;
+    color: #fff;
+    font-family: Trebuchet;
+}
+
+.h2_code {
+    color: #fff;
+    font-family: Trebuchet;
 }
